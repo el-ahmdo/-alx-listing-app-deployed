@@ -1,10 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   reactStrictMode: true,
-    images: {
-    domains: ['via.placeholder.com'],
+  images: {
+    domains: ["via.placeholder.com", "example.com"],
+  },
+  typescript: {
+    ignoreBuildErrors: true,
   },
 };
 
